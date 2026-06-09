@@ -12,7 +12,6 @@
 [![DVC](https://img.shields.io/badge/data-DVC-13ADC7)](https://dvc.org)
 [![Live API](https://img.shields.io/badge/live-API-brightgreen)](https://YOUR_API_URL.onrender.com/docs)
 
-**Live API:** https://YOUR_API_URL.onrender.com/docs  ← _Recruiters can test this_
 
 ---
 
