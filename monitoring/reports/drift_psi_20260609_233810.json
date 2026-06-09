@@ -1,0 +1,114 @@
+{
+  "timestamp": "2026-06-09T18:08:10.587524+00:00",
+  "total_features": 20,
+  "drifted_features": 3,
+  "drifted_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner"
+  ],
+  "drift_detected": true,
+  "threshold_psi": 0.1,
+  "details": {
+    "gender": {
+      "psi": 22.78684,
+      "drift_detected": true,
+      "severity": "HIGH"
+    },
+    "SeniorCitizen": {
+      "psi": 20.26565,
+      "drift_detected": true,
+      "severity": "HIGH"
+    },
+    "Partner": {
+      "psi": 25.36419,
+      "drift_detected": true,
+      "severity": "HIGH"
+    },
+    "Dependents": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "tenure": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "PhoneService": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "MultipleLines": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "InternetService": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "OnlineSecurity": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "OnlineBackup": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "DeviceProtection": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "TechSupport": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "StreamingTV": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "StreamingMovies": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "Contract": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "PaperlessBilling": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "PaymentMethod": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "MonthlyCharges": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "TotalCharges": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "Churn": {
+      "psi": 0.0,
+      "drift_detected": false,
+      "severity": "LOW"
+    }
+  }
+}

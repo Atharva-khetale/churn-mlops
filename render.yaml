@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: churn-mlops-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: MODELS_DIR
+        value: /app/models
+      - key: PREDICTION_LOG_PATH
+        value: /tmp/prediction_logs.csv
+    healthCheckPath: /health
+    autoDeploy: true

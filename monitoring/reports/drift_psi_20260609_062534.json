@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-09T06:25:34.499813+00:00",
+  "total_features": 4,
+  "drifted_features": 0,
+  "drifted_columns": [],
+  "drift_detected": false,
+  "threshold_psi": 0.2,
+  "details": {
+    "W": {
+      "psi": 0.02963,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "X": {
+      "psi": 0.02362,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "Y": {
+      "psi": 0.06283,
+      "drift_detected": false,
+      "severity": "LOW"
+    },
+    "Z": {
+      "psi": 0.04038,
+      "drift_detected": false,
+      "severity": "LOW"
+    }
+  }
+}

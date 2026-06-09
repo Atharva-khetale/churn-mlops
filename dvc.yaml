@@ -1,0 +1,39 @@
+stages:
+  ingest:
+    cmd: python -c "import sys; sys.path.insert(0,'src'); from data_ingestion import load_dataset; load_dataset()"
+    deps:
+      - src/data_ingestion.py
+    outs:
+      - data/raw_churn.csv
+
+  preprocess:
+    cmd: python -c "import sys; sys.path.insert(0,'src'); from data_ingestion import load_dataset; from preprocessing import preprocess; preprocess(load_dataset())"
+    deps:
+      - src/preprocessing.py
+      - data/raw_churn.csv
+    outs:
+      - data/train.csv
+      - data/test.csv
+      - models/scaler.pkl
+      - models/label_encoders.pkl
+
+  train:
+    cmd: python pipeline.py --stage train
+    deps:
+      - src/train.py
+      - data/train.csv
+      - data/test.csv
+    outs:
+      - models/best_model.pkl
+    metrics:
+      - metrics/scores.json:
+          cache: false
+
+  monitor:
+    cmd: python monitoring/drift_monitor.py
+    deps:
+      - monitoring/drift_monitor.py
+      - data/train.csv
+    outs:
+      - monitoring/reports:
+          cache: false
