@@ -28,7 +28,7 @@ GitHub Actions CI/CD
    └── Docker build + smoke test
           │
           ▼
-       Render Deploy
+       StreamLit Deploy
           │
           ▼
    ┌─────────────────────────────────────────────┐
@@ -125,6 +125,9 @@ uvicorn api.main:app --reload --port 8000
 
 # Tests + coverage
 pytest tests/ -v --cov=src --cov=api --cov=monitoring
+
+# Easy way (It will run frontend+Backend)
+python streamlit_app.py
 ```
 
 ---
